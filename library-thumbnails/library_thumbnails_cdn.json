@@ -1,12 +1,14 @@
 {
-  "total_items": 88,
+  "total_items": 131,
   "folder_counts": {
     "with-text": 44,
-    "without-text": 44
+    "without-text": 44,
+    "without-text-mac": 43
   },
   "folders": [
     "with-text",
-    "without-text"
+    "without-text",
+    "without-text-mac"
   ],
   "with-text": [
     {
@@ -450,6 +452,223 @@
       "name": "watch-later",
       "folder": "without-text",
       "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text/watch-later.webp"
+    }
+  ],
+  "without-text-mac": [
+    {
+      "name": "adult-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/adult-2.webp"
+    },
+    {
+      "name": "adult-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/adult-3.webp"
+    },
+    {
+      "name": "adult",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/adult.webp"
+    },
+    {
+      "name": "animation-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/animation-2.webp"
+    },
+    {
+      "name": "animation",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/animation.webp"
+    },
+    {
+      "name": "anime-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/anime-2.webp"
+    },
+    {
+      "name": "anime-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/anime-3.webp"
+    },
+    {
+      "name": "anime",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/anime.webp"
+    },
+    {
+      "name": "books-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/books-2.webp"
+    },
+    {
+      "name": "books-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/books-3.webp"
+    },
+    {
+      "name": "books",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/books.webp"
+    },
+    {
+      "name": "cartoon-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/cartoon-2.webp"
+    },
+    {
+      "name": "cartoon-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/cartoon-3.webp"
+    },
+    {
+      "name": "cartoon",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/cartoon.webp"
+    },
+    {
+      "name": "collection-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/collection-2.webp"
+    },
+    {
+      "name": "collection",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/collection.webp"
+    },
+    {
+      "name": "documentary",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/documentary.webp"
+    },
+    {
+      "name": "homemade-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/homemade-2.webp"
+    },
+    {
+      "name": "homemade",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/homemade.webp"
+    },
+    {
+      "name": "kids",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/kids.webp"
+    },
+    {
+      "name": "mixed-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/mixed-2.webp"
+    },
+    {
+      "name": "mixed-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/mixed-3.webp"
+    },
+    {
+      "name": "mixed",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/mixed.webp"
+    },
+    {
+      "name": "movies-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/movies-2.webp"
+    },
+    {
+      "name": "movies-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/movies-3.webp"
+    },
+    {
+      "name": "movies",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/movies.webp"
+    },
+    {
+      "name": "music-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/music-2.webp"
+    },
+    {
+      "name": "music-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/music-3.webp"
+    },
+    {
+      "name": "music",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/music.webp"
+    },
+    {
+      "name": "photos",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/photos.webp"
+    },
+    {
+      "name": "playlist",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/playlist.webp"
+    },
+    {
+      "name": "podcast-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/podcast-2.webp"
+    },
+    {
+      "name": "podcast-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/podcast-3.webp"
+    },
+    {
+      "name": "sports-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/sports-2.webp"
+    },
+    {
+      "name": "sports-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/sports-3.webp"
+    },
+    {
+      "name": "sports",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/sports.webp"
+    },
+    {
+      "name": "tv-shows-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/tv-shows-2.webp"
+    },
+    {
+      "name": "tv-shows-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/tv-shows-3.webp"
+    },
+    {
+      "name": "tv-shows",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/tv-shows.webp"
+    },
+    {
+      "name": "vintage-2",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/vintage-2.webp"
+    },
+    {
+      "name": "vintage-3",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/vintage-3.webp"
+    },
+    {
+      "name": "vintage",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/vintage.webp"
+    },
+    {
+      "name": "watch-later",
+      "folder": "without-text-mac",
+      "url": "https://cdn.jsdelivr.net/gh/gorillasuti/jellyplus-images@main/library-thumbnails/without-text-mac/watch-later.webp"
     }
   ]
 }
